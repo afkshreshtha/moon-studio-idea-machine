@@ -1,36 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# YouTube Release Idea Machine
 
-## Getting Started
+A lightweight studio utility built for AI film and music teams to turn a raw song concept or short film brief into a complete YouTube release metadata kit in seconds.
 
-First, run the development server:
+**Live Demo:** [Add your Vercel URL here]
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## What It Does
+- **Format-Aware Generation:** Tailors titles, tone, and structure for Original Songs / Music Videos, AI Short Films / Trailers, or Behind-the-Scenes / YouTube Shorts.
+- **Structured JSON Output:** Returns 5 distinct title angles with live mobile character-limit indicators (`<= 60 chars`), a ready-to-paste description with Credits/Timestamp placeholders, 10 hashtags, and 12 CSV YouTube Studio tags.
+- **One-Click Workflow:** Sample prompts for instant testing, per-section and full-kit copy buttons, and persistent local run history.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Technical Highlights
+- **Server-Side AI Proxy (`/api/generate`):** Keeps `GROQ_API_KEY` off the client, validates inputs, enforces JSON output via Groq (`llama-3.3-70b-versatile`), and applies in-memory IP rate limiting (10 req/min).
+- **Hydration-Safe History:** Uses React 19's `useSyncExternalStore` to sync run history with `localStorage` across tabs without triggering SSR hydration mismatches or cascading `useEffect` renders.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Local Setup
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Clone the repository and install dependencies:
+   ```bash
+   git clone <your-repo-url>
+   cd moon-studio-ideas
+   npm install"# moon-studio-idea-machine" 
