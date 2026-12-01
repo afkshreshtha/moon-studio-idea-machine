@@ -2,7 +2,7 @@
 
 A lightweight studio utility built for AI film and music teams to turn a raw song concept or short film brief into a complete YouTube release metadata kit in seconds.
 
-**Live Demo:** [Add your Vercel URL here]
+**Live Demo:** https://moon-studio-idea-machine.vercel.app
 
 ## What It Does
 - **Format-Aware Generation:** Tailors titles, tone, and structure for Original Songs / Music Videos, AI Short Films / Trailers, or Behind-the-Scenes / YouTube Shorts.
@@ -17,6 +17,6 @@ A lightweight studio utility built for AI film and music teams to turn a raw son
 
 1. Clone the repository and install dependencies:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/afkshreshtha/moon-studio-idea-machine
    cd moon-studio-ideas
    npm install"# moon-studio-idea-machine" 
