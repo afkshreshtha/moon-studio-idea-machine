@@ -10,7 +10,7 @@ A lightweight studio utility built for AI film and music teams to turn a raw son
 - **One-Click Workflow:** Sample prompts for instant testing, per-section and full-kit copy buttons, and persistent local run history.
 
 ## Technical Highlights
-- **Server-Side AI Proxy (`/api/generate`):** Keeps `GROQ_API_KEY` off the client, validates inputs, enforces JSON output via Groq (`llama-3.3-70b-versatile`), and applies in-memory IP rate limiting (10 req/min).
+- **Server-Side AI Proxy (`/api/generate`):** Keeps `GROQ_API_KEY` off the client, validates inputs, enforces JSON output via Groq (`openai/gpt-oss-120b`), and applies in-memory IP rate limiting (10 req/min).
 - **Hydration-Safe History:** Uses React 19's `useSyncExternalStore` to sync run history with `localStorage` across tabs without triggering SSR hydration mismatches or cascading `useEffect` renders.
 
 ## Local Setup
